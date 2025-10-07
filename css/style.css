@@ -1,0 +1,256 @@
+body{
+    margin: 0;
+    padding: 0 ;
+    font-family:monospace;
+    font-size: small;
+}
+
+#container{
+    display: flex;
+}
+
+#panel{
+    height: 100vh;
+    width: 10%;
+    /* border-right: 0.05em solid #b9b9b9; */
+    /* box-shadow: 0 0 0.5em 0.05em #303030; */
+    margin-right: 0.5em;
+    background-color: darkslategrey;
+    color: white;
+    font-size: small;
+}
+
+#panel div h3{
+    padding-left: 0.5em;
+    color: white;
+    background-color:cadetblue;
+    /* border-bottom: 0.05em solid #b9b9b9; */
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+
+#panel div{
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+    /* border-bottom: 0.05em solid #b9b9b9;
+    border-top: 0.05em solid #b9b9b9; */
+}
+
+#panel div h4{
+    margin-top: 0.0em;
+    margin-bottom: 0.0em;
+    margin-left: 0.5em;
+    padding: 0;
+}
+
+#panel div ul{
+    padding-left:0.5em;
+    padding-bottom: 0;
+    padding-bottom: 0;
+    margin: 0;
+}
+
+
+#panel div ul li{
+    list-style-type: none;
+    text-decoration: none;
+    margin-top:2.5em;
+    margin-bottom:2.5em;
+    text-align: left;
+}
+
+#panel div ul li a{
+color:cadetblue;
+text-decoration:none;
+}
+
+#panel div ul li a:hover{
+    color:white;
+    text-decoration:underline;
+}
+
+
+#panel div:hover{
+    visibility: visible;
+}
+
+#main{
+    width: 90%;
+    margin-left: 0.5em;
+    margin-right: 1em;
+    border-bottom: 0.05em solid #b9b9b9;
+}
+nav{
+    display: flex;
+    border-bottom: 0.05em solid #b9b9b9;
+    box-shadow: #b9b9b9;
+    margin-bottom: 1.5em;
+    text-align: center;
+    color:#303030;
+}
+
+.heading{
+    width: 90%;
+}
+
+.profile
+{
+    /* display: flex; */
+    width: 10%;
+    height: 5vh;
+    padding-top: 0.5em;
+    padding-left: 0;
+    padding-right: 0;
+    margin-left: 0;
+    margin-right: 0;
+    overflow: visible;
+    color:darkslategray;
+    background-color: white;
+    font-size: smaller;
+    /* justify-items: left; */
+}
+
+.profile link{
+    position: relative;
+    width: 100%;
+    border: 0.05em solid #b9b9b9;
+}
+
+.icon
+{
+    position: relative;
+    width: 2.5em;
+    height: 2.5em;
+    object-fit: cover;
+    margin-top:0.05em;
+    border-radius: 5em;
+}
+
+.icon-content   
+{
+    position: relative;
+    width: 1.5em;
+    height: 1.5em;
+    padding-right: 0.5em;
+}
+
+
+.profile a
+{
+    color:cadetblue;
+    text-decoration: none;
+}
+
+.profile ul{
+    width: 100%;
+    padding:0;
+    margin: 0;
+}
+
+.profile ul li{   
+    position: relative;
+    list-style-type: none;
+    background-color:darkslategray;
+    color:cadetblue;
+    padding-top: 0.25em;
+    padding-bottom: 0.25em;
+    padding-left: 0;
+    margin-left: 0;
+    visibility: hidden;
+    border-bottom: 0.05em solid cadetblue;
+}
+
+.profile:hover ul li{
+visibility: visible;
+}
+
+
+#searchbar{
+    padding: 1.5em;
+    margin: 0em;
+    border: 0.05em solid #b9b9b9;
+    border-radius: 0.5em;
+}
+
+#searchbar form input[type="text"]{
+    width: 30%;
+    height: 2em;
+    font-family:monospace;
+    text-align: center;
+    padding: 0.1em;
+    border: 0.05em solid #b9b9b9;
+    border-radius: 0.5em;
+    caret-color: black;
+}
+
+#searchbar form select{
+    width: 15%;
+    height: 2.4em;
+    font-family:monospace;
+    padding: 0.5em;
+    border: 0.05em solid #b9b9b9;
+    border-radius: 0.5em;
+}
+
+#searchbar form select:hover{
+background-color: cadetblue;
+border-bottom: 0.05em solid cadetblue;
+}
+
+#searchbar form select option{
+color:white;
+background-color: darkslategray;
+border-bottom: 0.05em solid cadetblue;
+}
+
+/* Not working*/
+#searchbar form select option:hover{
+background-color: cadetblue;
+border-bottom: 0.05em solid cadetblue ;
+}
+
+#searchbar form button{
+    width: 15%;
+    height: 2.4em;
+    background-color: darkslategrey;
+    color:white;
+    font-family:monospace;
+    padding: 0.5em;
+    border: 0.05em solid cadetblue;
+    border-radius: 0.5em;
+}
+
+#searchbar form button:hover{
+    background-color:cadetblue;
+}
+
+table {
+    width: 100%;
+    margin-top: 2em;
+    border-collapse: collapse;
+  }
+
+table a{
+    color: darkslategrey;
+}
+
+tbody tr:hover{
+    background-color:#dcdcdc;
+    border-bottom: 0.05em solid #000;
+}  
+
+/* td:hover{ */
+    /* background-color:lavender; */
+/* } */
+
+  th, td {
+    border-bottom: 1px solid #dcdcdc;
+    padding: 1em 0.5em;  /* top/bottom, left/right */
+    text-align: left;
+  }
+
+  th{
+    background-color: white;
+    color: black;
+    font-style: bold;
+  }

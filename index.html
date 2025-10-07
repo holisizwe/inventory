@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Two-Way Radio Management App by Andile Msani</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/auth.css">
+    </head>
+    <body>
+        <!--Container-->
+        <div id="container">
+            <!-- side panel -->
+            <div id="panel">
+                <!--Logo-->
+                <div>
+                    <h3>Dashboard</h3>
+                </div>
+                <!--end of Logo-->
+                
+                <!--Links-->
+                <div>                  
+                <ul>
+                    <li><img src="assets/png/asset.png" alt="" class="icon-content" /><a href="#asset">Assets</a></li>
+                    <li><img src="assets/png/repairs.png" alt="" class="icon-content" /><a href="#repairs">Repairs</a></li>
+                    <!-- <li><img src="assets/png/quotes.png" alt="" class="icon-content" /><a href="quotes">Quotes</a></li> -->
+                    <li><img src="assets/png/plant.png" alt="" class="icon-content" /><a href="#plant">Plant</a></li>
+                    <li><img src="assets/png/clients.png" alt="" class="icon-content" /><a href="#clients">Clients</a></li>
+                    <li><img src="assets/png/supplier.png" alt="" class="icon-content" /><a href="#suppliers">Suppliers</a></li>
+                    <!-- <li class="restricted"><img src="assets/png/clients.png" alt="" class="icon-content" /><a href="#admin" class="pink">Admin</a></li> -->
+                </ul>
+                </div>    
+            </div>
+            <!-- end of side panel -->
+
+            <!--Main div container-->
+            <div id="main">
+                <nav>
+                    <div class="heading">
+                        <h4>Two-way Radio App: Asset Management Application for two-way radios, by Andile Msani</h4> 
+                    </div>
+                    <div class="profile">
+                        <div class="profile-link">
+                            <img src="assets/png/user.png" alt="username" class="icon">
+                            <!-- <a href="#/profile">Username</a> -->
+                        </div>
+                        <div class="profile-link">
+                            <ul>
+                                <li><a href="#">View Profile</a></li>
+                                <li><a href="#">Logout</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+
+
+                </nav>
+                <!-- Content will go here -->
+                <div id="content">
+                    
+                    <div id="searchbar">
+                        <form action="/search" method="post">
+                            <input type="text" placeholder="Enter text here to search asset" name="search_text" id="search_text">
+                            <select name="search_status" id="search_status">
+                                <option value="all">All Statuses</option>
+                                <option value="not_received_status">Not Received</option>
+                                <option value="received_status">Received</option>
+                                <option value="repairs_status">Repaired</option>
+                                <option value="supplier_status">Sent to Supplier</option>
+                                <option value="scrapped_status">Scrapped</option>
+                                <option value="lost_status">Lost</option>
+                                <option value="replaced_status">Replaced</option>
+                                <option value="collected_status">Collected</option>
+                            </select>
+                            <select name="search_plant" id="search_plant">
+                                <option value="all">All Plants</option>
+                                <option value="coke">Coke Making</option>
+                                <option value="steel">Steel Plant</option>
+                                <option value="billet">Billet Mill</option>
+                                <option value="medium">Meduim Mill</option>
+                                <option value="rod">Rod Mill</option>
+                                <option value="ppo">PPO (Unitrans)</option>
+                                <option value="rail">Rail Ops</option>
+                                <option value="civil">Civil Maintenace</option>
+                                <option value="emergency">Emergency</option>
+                            </select>
+                            <select name="search_make" id="search_make">
+                                <option value="all">All Makes</option>
+                                <option value="icom_make">Icom</option>
+                                <option value="hytera_make">Hytera</option>
+                                <option value="motorola_make">Motorola</option>
+                                <option value="kenwood_make">kenwood</option>
+                            </select>
+                            <button>Search</button>
+                        </form>
+                    </div>
+
+                    <table>
+                        <thead>
+                        <tr>
+                            <th><input type="checkbox" name="" id=""></th>
+                            <th>Reference</th>
+                            <th>Model</th>
+                            <th>Serial Number</th>
+                            <th>Asset Number</th>
+                            <th>Plant</th>
+                            <th>Client</th>
+                            <th>Status</th>
+                            <th>Fault Description</th>
+                            <th>Date Received</th>
+                            <th>Date Collected</th>
+                            <th>Collected By</th>
+                        </tr>
+                        </thead> 
+                        <tbody>
+                            <!-- Database data here -->
+                        <tr>
+                            <td><input type="checkbox" name="" id=""></td>
+                            <td><a href="">000001</a></td>
+                            <td>IC-F3000</td>
+                            <td>Serial Number</td>
+                            <td>ABC11111</td>
+                            <td>Steel Plant</td>
+                            <td>A User</td>
+                            <td>Scrapped</td>
+                            <td>Fault Description</td>
+                            <td>07/07/2025</td>
+                            <td>07/07/205</td>
+                            <td>A User</td>
+                        </tr>
+
+                        <tr>
+                            <td><input type="checkbox" name="" id=""></td>
+                            <td><a href="">000002</a></td>
+                            <td>IC-F2000</td>
+                            <td>11100000</td>
+                            <td>ABC22222</td>
+                            <td>Medium Mill</td>
+                            <td>B User</td>
+                            <td>Repaired</td>
+                            <td>Speaker Faulty</td>
+                            <td>07/07/2025</td>
+                            <td>07/07/205</td>
+                            <td>B User</td>
+                        </tr>
+
+                        <tr>
+                            <td><input type="checkbox" name="" id=""></td>
+                            <td><a href="">000002</a></td>
+                            <td>IC-F2000</td>
+                            <td>11100000</td>
+                            <td>ABC22222</td>
+                            <td>Medium Mill</td>
+                            <td>B User</td>
+                            <td>Repaired</td>
+                            <td>Speaker Faulty</td>
+                            <td>07/07/2025</td>
+                            <td>07/07/205</td>
+                            <td>B User</td>
+                        </tr>
+
+                        <tr>
+                            <td><input type="checkbox" name="" id=""></td>
+                            <td><a href="">000002</a></td>
+                            <td>IC-F2000</td>
+                            <td>11100000</td>
+                            <td>ABC22222</td>
+                            <td>Medium Mill</td>
+                            <td>B User</td>
+                            <td>Repaired</td>
+                            <td>Speaker Faulty</td>
+                            <td>07/07/2025</td>
+                            <td>07/07/205</td>
+                            <td>B User</td>
+                        </tr>
+
+                        <tr>
+                            <td><input type="checkbox" name="" id=""></td>
+                            <td><a href="">000002</a></td>
+                            <td>IC-F2000</td>
+                            <td>11100000</td>
+                            <td>ABC22222</td>
+                            <td>Medium Mill</td>
+                            <td>B User</td>
+                            <td>Repaired</td>
+                            <td>Speaker Faulty</td>
+                            <td>07/07/2025</td>
+                            <td>07/07/205</td>
+                            <td>B User</td>
+                        </tr>
+
+                        <tr>
+                            <td><input type="checkbox" name="" id=""></td>
+                            <td><a href="">000002</a></td>
+                            <td>IC-F2000</td>
+                            <td>11100000</td>
+                            <td>ABC22222</td>
+                            <td>Medium Mill</td>
+                            <td>B User</td>
+                            <td>Repaired</td>
+                            <td>Speaker Faulty</td>
+                            <td>07/07/2025</td>
+                            <td>07/07/205</td>
+                            <td>B User</td>
+                        </tr>
+                            <!-- End of database data-->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- End of Manin-->
+        </div><!--End of container-->    
+    </body>
+</html>
